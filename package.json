@@ -32,18 +32,18 @@
   },
   "homepage": "https://github.com/mlibrary/prejudice#readme",
   "devDependencies": {
-    "@babel/preset-env": "^8.1.4",
+    "@babel/preset-env": "^8.1.5",
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^6.0.1",
+    "@stylistic/eslint-plugin": "^6.1.2",
     "babel-loader": "^10.1.1",
-    "eslint": "^10.16.0",
-    "globals": "^17.14.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
     "terser-webpack-plugin": "^5.6.1",
-    "webpack": "^5.113.0",
-    "webpack-cli": "^7.3.1"
+    "webpack": "^5.114.5",
+    "webpack-cli": "^8.0.0"
   },
   "dependencies": {
-    "idle-timeout": "^2.5.0",
+    "idle-timeout": "^2.7.0",
     "reqwest": "^2.0.5",
     "xhr2": "^0.2.1"
   }
